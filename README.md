@@ -13,7 +13,7 @@ A structured, hands-on repository documenting my Machine Learning journey—cove
 
 ## Live Demo
 
-* **Placement Predictor (End-to-End ML App):** [Launch Live App](https://machinelearning-gi6mnfxi86vukirvnzrs5i.streamlit.app/)
+* **Placement Predictor (End-to-End ML App):** [Launch Live App](https://machinelearning-cuhbnc3vfethn9zfwxg64q.streamlit.app/)
 
 ---
 
