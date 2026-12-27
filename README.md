@@ -1,6 +1,6 @@
 # Machine Learning
 
-A structured, hands-on repository documenting my Machine Learning journey—covering mathematics and statistics for ML, numerical computing, data acquisition, data cleaning, exploratory visualization, and an end-to-end deployed ML project.
+A structured, hands-on repository documenting my Machine Learning journey—covering mathematics and statistics for ML, numerical computing, data acquisition (APIs, SQL, JSON, CSV, and web scraping), data cleaning, exploratory visualization, and an end-to-end deployed ML project.
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white)
@@ -13,7 +13,7 @@ A structured, hands-on repository documenting my Machine Learning journey—cove
 
 ## Live Demo
 
-* **Placement Predictor (End-to-End ML App):** [Launch Live App](https://machinelearning-cuhbnc3vfethn9zfwxg64q.streamlit.app/)
+* **Placement Predictor (End-to-End ML App):** [Launch Live App](https://machinelearning-gi6mnfxi86vukirvnzrs5i.streamlit.app/)
 
 ---
 
@@ -34,6 +34,8 @@ Machine_learning/
 │   ├── working_csv_file.ipynb               # CSV/TSV parsing, encodings, chunking & remote reads
 │   ├── working_with_json_sql.ipynb          # JSON parsing, live JSON APIs & MySQL queries
 │   ├── fetching_data_from_api.ipynb         # Paginated REST API ingestion (TMDB Top Rated Movies)
+│   ├── web_scraping_.ipynb                  # Web scraping anime data & exporting to CSV
+│   ├── anime_data.csv                       # Scraped anime dataset
 │   └── (datasets: CSV, TSV, JSON, API exports)
 ├── Data cleaning/
 │   ├── Data_accesseing&cleaning.ipynb       # Clinical trials wrangling (Assess → Define → Code → Test)
@@ -59,3 +61,7 @@ Machine_learning/
 ├── .devcontainer/
 │   └── devcontainer.json                    # VS Code Dev Container / Codespaces config
 └── README.md
+```
+[![GitHub](https://img.shields.io/badge/GitHub-nirajsharma9673--cmd-181717?style=flat-square&logo=github)](https://github.com/nirajsharma9673-cmd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Niraj%20Sharma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niraj-sharma-a97b5b386)
+[![Kaggle](https://img.shields.io/badge/Kaggle-nirajsharma9673-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/nirajsharma9673)
